@@ -1,0 +1,4 @@
+gradio==6.33.1
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
